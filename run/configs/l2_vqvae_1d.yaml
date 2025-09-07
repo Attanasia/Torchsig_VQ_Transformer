@@ -1,0 +1,25 @@
+model_type: 1d
+vqvae_1d:
+  dataset:
+    iq_samples: 1024
+    mod_classes:
+    - 4ask
+    - 8pam
+    - 16psk
+    - 32qam_cross
+    - 2fsk
+    - ofdm-256
+    samples_per_class: 1000
+  model:
+    cl_coeff: 0.0001
+    codebook_dim: 64
+    codebook_slots: 128
+    hidden_dim: 128
+    in_feat_dim: 2
+    kl_coeff: 0.001
+    num_res_blocks: 2
+    out_feat_dim: 2
+  training:
+    batch_size: 128
+    epochs: 20
+    num_gpus: 2

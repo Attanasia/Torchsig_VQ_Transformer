@@ -1,0 +1,32 @@
+audio_classifier:
+  dataset:
+    audio_mnist_path: ../Data/
+    reshape_dimensions:
+    - 2
+    - 128
+    - 125
+    train_split: 0.7
+    val_split: 0.15
+  model:
+    learning_rate: 0.001
+  training:
+    batch_size: 64
+    epochs: 25
+    num_gpus: 1
+torchsig_classifier:
+  dataset:
+    iq_samples: 1024
+    mod_classes:
+    - 4ask
+    - 8pam
+    - 16psk
+    - 32qam_cross
+    - 2fsk
+    - ofdm-256
+    samples_per_class: 2000
+  model:
+    learning_rate: 0.001
+  training:
+    batch_size: 64
+    epochs: 20
+    num_gpus: 1

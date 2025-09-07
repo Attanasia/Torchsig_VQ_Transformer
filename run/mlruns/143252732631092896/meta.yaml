@@ -1,0 +1,6 @@
+artifact_location: file:///home/attanasia/Torchsig_VQ_Transformer/run/mlruns/143252732631092896
+creation_time: 1742245379371
+experiment_id: '143252732631092896'
+last_update_time: 1742245379371
+lifecycle_stage: active
+name: training_pipeline

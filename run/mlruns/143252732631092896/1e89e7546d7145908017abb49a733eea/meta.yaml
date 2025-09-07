@@ -1,0 +1,15 @@
+artifact_uri: file:///home/attanasia/Torchsig_VQ_Transformer/run/mlruns/143252732631092896/1e89e7546d7145908017abb49a733eea/artifacts
+end_time: 1742307227254
+entry_point_name: ''
+experiment_id: '143252732631092896'
+lifecycle_stage: active
+run_id: 1e89e7546d7145908017abb49a733eea
+run_name: Efficient Net Classifier
+run_uuid: 1e89e7546d7145908017abb49a733eea
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1742304108768
+status: 3
+tags: []
+user_id: attanasia
