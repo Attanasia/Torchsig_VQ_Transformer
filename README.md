@@ -1,6 +1,6 @@
 # Torchsig-VQ-Transformer
 
-This repository contains the implementation of the Torchsig-VQ-Transformer model, including training scripts, evaluation utilities, saved models, and results. The project structure is organized to facilitate reproducibility and modularity.
+This project is an expansion of the original work by Yagna(https://github.com/yagnaVNK/Torchsig-VQ-Transformer).This repository contains the implementation of the Torchsig-VQ-Transformer model, including training scripts, evaluation utilities, saved models, and results. The project structure is organized to facilitate reproducibility and modularity.
 
 ---
 
